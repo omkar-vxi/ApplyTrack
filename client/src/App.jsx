@@ -1,11 +1,7 @@
+import Dashboard from './pages/Dashboard.jsx';
+
 function App() {
-  return (
-    <main className="welcome">
-      <p className="eyebrow">Job application management</p>
-      <h1>ApplyTrack</h1>
-      <p>Your application tracking workspace is ready to build.</p>
-    </main>
-  );
+  return <Dashboard />;
 }
 
 export default App;
